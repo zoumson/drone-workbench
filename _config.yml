@@ -12,3 +12,16 @@ plugins:
   - jekyll-titles-from-headings
 exclude:
   - originals/
+defaults:
+  - scope:
+      path: "posts/dji-mini-4-pro-arm-hinge-replacement"
+    values:
+      title: "DJI Mini 4 Pro Arm Hinge Replacement"
+      description: "How I replaced a broken front arm hinge on my DJI Mini 4 Pro after a crash: disassembly, hinge replacement, reassembly, power-on test and gimbal stuck fix."
+      image: /posts/dji-mini-4-pro-arm-hinge-replacement/images/hinge-02.jpg
+  - scope:
+      path: "posts/dji-mini-4-pro-teardown-shell"
+    values:
+      title: "DJI Mini 4 Pro Teardown: Top and Bottom Shell"
+      description: "Photo teardown of the DJI Mini 4 Pro: bottom shell removal, top shell, gimbal and sensors, and reassembly step by step."
+      image: /posts/dji-mini-4-pro-teardown-shell/images/shell-13.jpg
