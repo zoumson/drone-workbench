@@ -19,6 +19,11 @@ Current drone: **DJI Mini 4 Pro**
 | 01 | 2026-12-08 | [Hinge replacement](posts/01-front-arm-hinge-replacement/README.md) |
 | 02 | 2026-12-08 | [Shell open and close](posts/02-shell-disassembly-reassembly/README.md) |
 
+## Manual
+
+- [DJI Mini 4 Pro User Manual v1.4 (EN, PDF)](manuals/DJI_Mini_4_Pro_User_Manual_v1.4_EN.pdf)
+- Source: [DJI downloads](https://www.dji.com/downloads/products/mini-4-pro)
+
 ## To do
 
 - [ ] Fix gimbal
