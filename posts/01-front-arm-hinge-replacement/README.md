@@ -6,7 +6,10 @@
 
 By Adama Zouma  |  December 2026
 
-After damage to the front arm of my DJI Mini 4 Pro, I decided to investigate the folding hinge and document the repair myself. The goal was to restore the mechanical assembly without unnecessarily replacing working electronics, then validate the aircraft one subsystem at a time.
+- Damage to the front arm of my DJI Mini 4 Pro, so I opened it up to look at the folding hinge.
+- I documented the repair myself.
+- Goal: restore the mechanical assembly without replacing electronics that still work.
+- Then test the aircraft one subsystem at a time.
 
 | ![](images/hinge-01.jpg) | ![](images/hinge-02.jpg) |
 |:---:|:---:|
@@ -14,11 +17,18 @@ After damage to the front arm of my DJI Mini 4 Pro, I decided to investigate the
 
 ### Where the repair stands
 
-The aircraft boots, connects to the controller, transmits live video and starts its motors. A gimbal-stuck warning remains unresolved. This is a repair journal, not a certified service procedure or a completed flight repair.
+- ✅ Boots
+- ✅ Connects to the controller
+- ✅ Sends live video
+- ✅ Starts its motors
+- ❌ Gimbal-stuck warning still open
+- ⚠️ This is a repair journal, not a certified service procedure. The repair is not finished and the drone is not cleared to fly.
 
 ## 01 · Preparation and inspection
 
-I began by examining the damaged joint and organizing the small fasteners and tools. The folding arm, hinge, surrounding shell and wiring all need to be considered separately.
+- Examined the damaged joint.
+- Organized the small fasteners and tools.
+- The folding arm, hinge, surrounding shell and wiring each need checking separately.
 
 | ![](images/hinge-03.jpg) | ![](images/hinge-04.jpg) |
 |:---:|:---:|
@@ -34,7 +44,9 @@ I began by examining the damaged joint and organizing the small fasteners and to
 
 ## 02 · Opening the aircraft
 
-Accessing the hinge required opening the housing and working around the camera, vision sensors and internal frame. The photographs show the shell being separated and the electronics exposed.
+- Reaching the hinge means opening the housing.
+- You work around the camera, vision sensors and internal frame.
+- Photos: the shell being separated and the electronics exposed.
 
 | ![](images/hinge-05.jpg) | ![](images/hinge-06.jpg) |
 |:---:|:---:|
@@ -49,7 +61,9 @@ Accessing the hinge required opening the housing and working around the camera, 
 
 ## 03 · Hinge replacement
 
-The central task was restoring the front-arm folding joint. I examined the hinge assembly and its attachment to the arm and chassis before seating the arm back into position.
+- Main task: restore the front-arm folding joint.
+- Examined the hinge assembly and how it attaches to the arm and chassis.
+- Seated the arm back into position.
 
 | ![](images/hinge-07.jpg) | ![](images/hinge-08.jpg) |
 |:---:|:---:|
@@ -65,7 +79,11 @@ The central task was restoring the front-arm folding joint. I examined the hinge
 
 ## 04 · Reassembling the shell
 
-With the arm back in place, I worked through the front covers, lower vision assembly and bottom shell. The sensor openings and gimbal clearance were important alignment points.
+- With the arm back in place, I refitted in this order:
+  1. Front covers
+  2. Lower vision assembly
+  3. Bottom shell
+- Key alignment points: the sensor openings and gimbal clearance.
 
 | ![](images/hinge-09.jpg) | ![](images/hinge-10.jpg) |
 |:---:|:---:|
@@ -80,7 +98,10 @@ With the arm back in place, I worked through the front covers, lower vision asse
 
 ## 05 · Power-on and motor checks
 
-After reassembly I inserted the battery, powered on the aircraft and connected the remote controller. Live camera video appeared. I also initiated a brief motor-start test with all propellers removed.
+- Inserted the battery and powered on the aircraft.
+- Connected the remote controller.
+- Live camera video appeared.
+- Ran a short motor-start test with all propellers removed.
 
 | ![](images/hinge-11.jpg) | ![](images/hinge-12.jpg) |
 |:---:|:---:|
@@ -113,9 +134,15 @@ After reassembly I inserted the battery, powered on the aircraft and connected t
 
 ### Lessons from the repair
 
-A successful boot is only the first milestone. Mechanical integrity, electrical connectivity and sensor functionality are separate validation tasks. Documenting each stage makes troubleshooting easier and helps distinguish a newly introduced assembly issue from damage caused by the original incident.
+- A successful boot is only the first milestone.
+- Mechanical integrity, electrical connections and sensors each need their own checks.
+- Documenting each stage makes troubleshooting easier.
+- It also helps tell new assembly problems apart from damage caused by the original crash.
 
-Reference: personal repair photographs and bench-test observations; How-FixIT DJI Mini 4 Pro disassembly and repair video was visible during the workshop. Its full procedure was not independently reviewed for this article.
+### Reference
+
+- My own repair photos and bench-test observations.
+- A How-FixIT DJI Mini 4 Pro disassembly and repair video was playing during the work. I didn't review its full procedure for this article.
 
 ---
 
