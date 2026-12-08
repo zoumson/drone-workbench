@@ -62,7 +62,13 @@ After seating the bottom cover, I inspected the front seams and installed the re
 |:---:|:---:|
 | *Bottom cover and front seams after assembly* | *Powered drone during unloaded motor test* |
 
-Safety note: do not fly until the gimbal fault, damaged arm and hinge integrity have been resolved and all preflight checks pass. Screw dimensions, torque values and exact clip-release order were not independently verified.
+### Safety notes
+
+- ⚠️ Don't fly until all of these are resolved and every preflight check passes:
+  - the gimbal fault
+  - the damaged arm
+  - the hinge
+- ⚠️ Screw dimensions, torque values and the exact clip-release order were not verified.
 
 ---
 

@@ -26,7 +26,11 @@ I began by examining the damaged joint and organizing the small fasteners and to
 
 ### Workshop notes
 
-Remove the battery and propellers before disassembly. Photograph each layer, keep screws grouped by location, and use plastic opening tools around clips. Screw dimensions and tightening torque were not verified; do not substitute screws by appearance alone.
+- Remove the battery and propellers before disassembly.
+- Photograph each layer.
+- Keep screws grouped by location.
+- Use plastic opening tools around clips.
+- ⚠️ Screw dimensions and tightening torque were not verified. Don't swap screws based on looks alone.
 
 ## 02 · Opening the aircraft
 
@@ -38,7 +42,10 @@ Accessing the hinge required opening the housing and working around the camera, 
 
 ### Workshop notes
 
-Release clips gently rather than pulling the shell apart. Protect the gimbal and flexible cables. Record connector positions before disconnecting anything. The exact connector-removal sequence is not established by this photo record.
+- Release clips gently. Don't pull the shell apart.
+- Protect the gimbal and flexible cables.
+- Note connector positions before disconnecting anything.
+- ⚠️ The exact connector-removal order isn't shown in these photos.
 
 ## 03 · Hinge replacement
 
@@ -50,7 +57,11 @@ The central task was restoring the front-arm folding joint. I examined the hinge
 
 ### Workshop notes
 
-Check the replacement hinge orientation against the original and the opposite arm. Ensure wiring is not trapped or stretched and the joint folds and locks correctly. Exact replacement part number, fastener specifications and torque remain unverified. A damaged arm or chassis must be replaced or professionally inspected before flight.
+- Check the new hinge's orientation against the original and the opposite arm.
+- Make sure wiring isn't trapped or stretched.
+- Check the joint folds and locks correctly.
+- ⚠️ Part number, fastener specs and torque were not verified.
+- ⚠️ A damaged arm or chassis must be replaced or professionally inspected before flight.
 
 ## 04 · Reassembling the shell
 
@@ -62,7 +73,10 @@ With the arm back in place, I worked through the front covers, lower vision asse
 
 ### Workshop notes
 
-Route cables clear of clips and screw bosses. Align the cover before tightening; screws should not be used to pull a misaligned shell together. Inspect the front gimbal opening and all seams. The rear arm also shows visible damage in the repair photographs and needs structural inspection.
+- Route cables clear of clips and screw bosses.
+- Align the cover before tightening. Don't use screws to pull a misaligned shell together.
+- Inspect the front gimbal opening and all seams.
+- ⚠️ The rear arm also shows visible damage in the photos and needs a structural inspection.
 
 ## 05 · Power-on and motor checks
 
@@ -74,7 +88,10 @@ After reassembly I inserted the battery, powered on the aircraft and connected t
 
 ### Workshop notes
 
-For bench testing use a clean, hard surface, not carpet. Keep propellers removed and stop motors promptly. Motor startup was observed, but individual motor speed, vibration, current and loaded performance were not measured.
+- Bench test on a clean, hard surface, not carpet.
+- Keep propellers removed.
+- Stop motors promptly.
+- ⚠️ Motors started, but speed, vibration, current and performance under load were not measured.
 
 ## 06 · Results and next steps
 
@@ -89,7 +106,10 @@ For bench testing use a clean, hard surface, not carpet. Keep propellers removed
 
 ### What I would check next
 
-With the battery removed, inspect gimbal clearance, cable routing and mounting. Do not force the gimbal. Once mechanical obstruction is ruled out, check the DJI Fly gimbal calibration and diagnostics. Have the damaged arm and hinge inspected before installing propellers or attempting flight.
+- With the battery removed, inspect gimbal clearance, cable routing and mounting.
+- Don't force the gimbal.
+- Once nothing is physically blocking it, run gimbal calibration and diagnostics in DJI Fly.
+- Have the damaged arm and hinge inspected before fitting propellers or flying.
 
 ### Lessons from the repair
 
