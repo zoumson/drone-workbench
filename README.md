@@ -1,6 +1,6 @@
-# My DJI Journey
+# Drone Workbench
 
-A repair and build log for my drones. I'm currently flying (and fixing) a **DJI Mini 4 Pro**.
+My DJI journey: a repair and build log for my drones. I'm currently flying (and fixing) a **DJI Mini 4 Pro**.
 
 Each post is a photo record of what I did, what worked and what's still open. These are personal notes, not official DJI service procedures.
 
