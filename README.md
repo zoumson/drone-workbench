@@ -1,37 +1,35 @@
 # Drone Workbench
 
-My DJI journey: a repair and build log for my drones. I'm currently flying (and fixing) a **DJI Mini 4 Pro**.
+My DJI journey: repair and build log.
 
-Each post is a photo record of what I did, what worked and what's still open. These are personal notes, not official DJI service procedures.
+Current drone: **DJI Mini 4 Pro**
 
-![Reassembled DJI Mini 4 Pro on the bench](posts/01-front-arm-hinge-replacement/images/hinge-02.jpg)
+![DJI Mini 4 Pro on the bench](posts/01-front-arm-hinge-replacement/images/hinge-02.jpg)
 
-## Drones
+## Status
 
-| Drone | Status |
-|---|---|
-| DJI Mini 4 Pro | Boots, links to controller, live video, motors start. Gimbal-stuck warning open; not cleared to fly. |
+- ✅ Boots, controller, video, motors
+- ❌ Gimbal stuck
+- ⚠️ Not cleared to fly
 
 ## Posts
 
 | # | Date | Post |
 |---|---|---|
-| 01 | 2026-12-08 | [Hinge replacement and testing](posts/01-front-arm-hinge-replacement/README.md) |
-| 02 | 2026-12-08 | [Shell disassembly and reassembly](posts/02-shell-disassembly-reassembly/README.md) |
+| 01 | 2026-12-08 | [Hinge replacement](posts/01-front-arm-hinge-replacement/README.md) |
+| 02 | 2026-12-08 | [Shell open and close](posts/02-shell-disassembly-reassembly/README.md) |
 
-## Open items
+## To do
 
-- [ ] Fix the gimbal-stuck warning (check clearance and cable routing, then DJI Fly gimbal calibration)
-- [ ] Inspect the damaged rear arm
-- [ ] Verify vision sensors and IMU
-- [ ] First test flight after all preflight checks pass
+- [ ] Fix gimbal
+- [ ] Inspect rear arm
+- [ ] Test sensors and IMU
+- [ ] First flight
 
-## Layout
+## Add a post
 
-```
-posts/<nn>-<slug>/README.md   one post per folder
-posts/<nn>-<slug>/images/     that post's photos
-originals/                    the original Word documents
-```
+1. Create `posts/03-<name>/README.md`
+2. Put photos in `posts/03-<name>/images/`
+3. Add a row to **Posts**
 
-To add a post: create `posts/03-<slug>/README.md`, put photos in its `images/` folder, and add a row to the table above.
+*Original Word docs are in `originals/`.*

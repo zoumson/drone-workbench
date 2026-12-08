@@ -1,8 +1,8 @@
 [← All posts](../../README.md)
 
-# Inside the DJI Mini 4 Pro
+# Hinge replacement
 
-*Disassembly, front-arm hinge replacement and testing*
+*DJI Mini 4 Pro · Part 01*
 
 By Adama Zouma  |  December 2026
 
@@ -143,4 +143,4 @@ By Adama Zouma  |  December 2026
 
 ---
 
-Next: [Part 02 — Shell disassembly and reassembly](../02-shell-disassembly-reassembly/README.md)
+Next: [Part 02 — Shell open and close](../02-shell-disassembly-reassembly/README.md)

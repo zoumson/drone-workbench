@@ -1,10 +1,10 @@
 [← All posts](../../README.md)
 
-# DJI Mini 4 Pro — Top and bottom shell
+# Shell open and close
 
-*Disassembly and reassembly*
+*DJI Mini 4 Pro · Part 02*
 
-By Adama Zouma  |  8 December 2026  |  Part 02
+By Adama Zouma  |  8 December 2026
 
 - Part 2 of my Mini 4 Pro repair.
 - Focus: opening and closing the shell.
@@ -98,4 +98,4 @@ By Adama Zouma  |  8 December 2026  |  Part 02
 
 ---
 
-Previous: [Part 01 — Hinge replacement and testing](../01-front-arm-hinge-replacement/README.md)
+Previous: [Part 01 — Hinge replacement](../01-front-arm-hinge-replacement/README.md)
