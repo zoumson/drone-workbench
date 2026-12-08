@@ -1,10 +1,12 @@
 [← All posts](../../README.md)
 
-# Shell open and close
+# DJI Mini 4 Pro Teardown: Top and Bottom Shell
 
-*DJI Mini 4 Pro · Part 02*
+*Part 02 · Disassembly and reassembly*
 
 By Adama Zouma  |  8 December 2026
+
+How to open and close the top and bottom shell of a DJI Mini 4 Pro: a photo teardown covering bottom shell removal, the gimbal, the sensors, and reassembly.
 
 - Part 2 of my Mini 4 Pro repair.
 - Focus: opening and closing the shell.
@@ -16,7 +18,7 @@ By Adama Zouma  |  8 December 2026
 - Checked the shell seams.
 - Grouped screws by location. Look-alike screws may differ.
 
-| ![](images/shell-01.jpg) | ![](images/shell-02.jpg) |
+| ![DJI Mini 4 Pro tools and screws](images/shell-01.jpg) | ![DJI Mini 4 Pro shell and arm joints](images/shell-02.jpg) |
 |:---:|:---:|
 | *Tools and screws* | *Shell and arm joints* |
 
@@ -30,7 +32,7 @@ By Adama Zouma  |  8 December 2026
 - Don't press on the sensor lenses.
 - Check for hidden screws or clips before lifting.
 
-| ![](images/shell-03.jpg) | ![](images/shell-04.jpg) |
+| ![DJI Mini 4 Pro opening the bottom cover](images/shell-03.jpg) | ![DJI Mini 4 Pro underside and sensors](images/shell-04.jpg) |
 |:---:|:---:|
 | *Opening the bottom cover* | *Underside and sensors* |
 
@@ -41,7 +43,7 @@ By Adama Zouma  |  8 December 2026
 - Don't push the gimbal. Impacts can damage it (p.71).
 - ⚠️ Clip release direction not recorded.
 
-| ![](images/shell-05.jpg) | ![](images/shell-06.jpg) |
+| ![DJI Mini 4 Pro front shell open](images/shell-05.jpg) | ![DJI Mini 4 Pro gimbal and shell](images/shell-06.jpg) |
 |:---:|:---:|
 | *Front shell open* | *Gimbal and shell* |
 
@@ -52,7 +54,7 @@ By Adama Zouma  |  8 December 2026
 - Don't disturb thermal pads.
 - ⚠️ Board removal not covered.
 
-| ![](images/shell-07.jpg) | ![](images/shell-08.jpg) |
+| ![DJI Mini 4 Pro top shell open](images/shell-07.jpg) | ![DJI Mini 4 Pro electronics close-up](images/shell-08.jpg) |
 |:---:|:---:|
 | *Top shell open* | *Electronics close-up* |
 
@@ -63,7 +65,7 @@ By Adama Zouma  |  8 December 2026
 - Align around the arms and front sensors.
 - Shell should seat on its own. Don't force it with screws.
 
-| ![](images/shell-09.jpg) | ![](images/shell-10.jpg) |
+| ![DJI Mini 4 Pro aligning the shell](images/shell-09.jpg) | ![DJI Mini 4 Pro front seam and arm screw](images/shell-10.jpg) |
 |:---:|:---:|
 | *Aligning the shell* | *Front seam and arm screw* |
 
@@ -76,7 +78,7 @@ By Adama Zouma  |  8 December 2026
 - Keep camera and sensor openings clear.
 - Each screw back in its own hole.
 
-| ![](images/shell-11.jpg) | ![](images/shell-12.jpg) |
+| ![DJI Mini 4 Pro downward sensors and light](images/shell-11.jpg) | ![DJI Mini 4 Pro bottom cover in place](images/shell-12.jpg) |
 |:---:|:---:|
 | *Downward sensors and light* | *Bottom cover in place* |
 
@@ -88,9 +90,9 @@ By Adama Zouma  |  8 December 2026
 - ✅ Live video
 - ✅ Motors start (no propellers)
 - ❌ Gimbal-stuck warning
-- To do: flight test and structural check. See [Part 01 → Next steps](../01-front-arm-hinge-replacement/README.md#next-steps).
+- To do: flight test and structural check. See [Part 01 → Next steps](../dji-mini-4-pro-arm-hinge-replacement/README.md#next-steps).
 
-| ![](images/shell-13.jpg) | ![](images/shell-14.jpg) |
+| ![DJI Mini 4 Pro closed up](images/shell-13.jpg) | ![DJI Mini 4 Pro motor test, powered on](images/shell-14.jpg) |
 |:---:|:---:|
 | *Closed up* | *Motor test, powered on* |
 
@@ -105,8 +107,8 @@ By Adama Zouma  |  8 December 2026
 
 ### Reference
 
-- [DJI Mini 4 Pro User Manual v1.4](../../manuals/DJI_Mini_4_Pro_User_Manual_v1.4_EN.pdf)
+- DJI Mini 4 Pro User Manual v1.4, from [DJI downloads](https://www.dji.com/downloads/products/mini-4-pro). Page numbers refer to this version.
 
 ---
 
-Previous: [Part 01 — Hinge replacement](../01-front-arm-hinge-replacement/README.md)
+Previous: [Part 01 — DJI Mini 4 Pro Arm Hinge Replacement](../dji-mini-4-pro-arm-hinge-replacement/README.md)

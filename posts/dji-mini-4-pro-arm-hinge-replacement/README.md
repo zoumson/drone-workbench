@@ -1,16 +1,18 @@
 [← All posts](../../README.md)
 
-# Hinge replacement
+# DJI Mini 4 Pro Arm Hinge Replacement
 
-*DJI Mini 4 Pro · Part 01*
+*Part 01 · Broken front arm, DIY crash repair*
 
 By Adama Zouma  |  December 2026
+
+How I replaced a broken front arm hinge on my DJI Mini 4 Pro after a crash, with photos of every step: disassembly, hinge replacement, reassembly and power-on testing.
 
 - Front arm damaged; replaced the broken hinge.
 - Goal: fix the mechanics, keep the working electronics.
 - Tested each subsystem after.
 
-| ![](images/hinge-01.jpg) | ![](images/hinge-02.jpg) |
+| ![DJI Mini 4 Pro damaged arm joint](images/hinge-01.jpg) | ![DJI Mini 4 Pro reassembled, bench test without propellers](images/hinge-02.jpg) |
 |:---:|:---:|
 | *Damaged arm joint* | *Reassembled, bench test without propellers* |
 
@@ -29,7 +31,7 @@ By Adama Zouma  |  December 2026
 - Sorted tools and screws.
 - Check arm, hinge, shell and wiring separately.
 
-| ![](images/hinge-03.jpg) | ![](images/hinge-04.jpg) |
+| ![DJI Mini 4 Pro driver and screws](images/hinge-03.jpg) | ![DJI Mini 4 Pro folding joint](images/hinge-04.jpg) |
 |:---:|:---:|
 | *Driver and screws* | *Folding joint* |
 
@@ -47,7 +49,7 @@ By Adama Zouma  |  December 2026
 - Open the housing to reach the hinge.
 - Work around the camera, sensors and frame.
 
-| ![](images/hinge-05.jpg) | ![](images/hinge-06.jpg) |
+| ![DJI Mini 4 Pro separating the lower shell](images/hinge-05.jpg) | ![DJI Mini 4 Pro electronics exposed](images/hinge-06.jpg) |
 |:---:|:---:|
 | *Separating the lower shell* | *Electronics exposed* |
 
@@ -64,7 +66,7 @@ By Adama Zouma  |  December 2026
 - Fitted the new one to the arm and chassis.
 - Seated the arm.
 
-| ![](images/hinge-07.jpg) | ![](images/hinge-08.jpg) |
+| ![DJI Mini 4 Pro hinge at the arm root](images/hinge-07.jpg) | ![DJI Mini 4 Pro arm seated, side screw visible](images/hinge-08.jpg) |
 |:---:|:---:|
 | *Hinge at the arm root* | *Arm seated, side screw visible* |
 
@@ -85,7 +87,7 @@ By Adama Zouma  |  December 2026
   3. Bottom shell
 - Align around the sensors and gimbal.
 
-| ![](images/hinge-09.jpg) | ![](images/hinge-10.jpg) |
+| ![DJI Mini 4 Pro downward sensors](images/hinge-09.jpg) | ![DJI Mini 4 Pro bottom cover seated](images/hinge-10.jpg) |
 |:---:|:---:|
 | *Downward sensors* | *Bottom cover seated* |
 
@@ -103,7 +105,7 @@ By Adama Zouma  |  December 2026
 - Live video OK.
 - Motors started, no propellers.
 
-| ![](images/hinge-11.jpg) | ![](images/hinge-12.jpg) |
+| ![DJI Mini 4 Pro battery LEDs on](images/hinge-11.jpg) | ![DJI Mini 4 Pro live feed, gimbal-stuck warning](images/hinge-12.jpg) |
 |:---:|:---:|
 | *Battery LEDs on* | *Live feed, gimbal-stuck warning* |
 
@@ -139,7 +141,7 @@ By Adama Zouma  |  December 2026
 | Vision sensors / IMU | ❓ Not checked |
 | Structure / flight | ❓ Not checked; not cleared to fly |
 
-### Why the gimbal may be stuck (manual p.71–72)
+### DJI Mini 4 Pro gimbal stuck: causes (manual p.71–72)
 
 - Gimbal motor enters **protection mode** if blocked or hit hard.
 - A crash can damage precision parts inside the gimbal.
@@ -185,9 +187,9 @@ By Adama Zouma  |  December 2026
 ### Reference
 
 - My photos and bench tests.
-- [DJI Mini 4 Pro User Manual v1.4](../../manuals/DJI_Mini_4_Pro_User_Manual_v1.4_EN.pdf).
+- DJI Mini 4 Pro User Manual v1.4, from [DJI downloads](https://www.dji.com/downloads/products/mini-4-pro). Page numbers refer to this version.
 - How-FixIT DJI Mini 4 Pro repair video (not fully reviewed).
 
 ---
 
-Next: [Part 02 — Shell open and close](../02-shell-disassembly-reassembly/README.md)
+Next: [Part 02 — DJI Mini 4 Pro Teardown: Top and Bottom Shell](../dji-mini-4-pro-teardown-shell/README.md)

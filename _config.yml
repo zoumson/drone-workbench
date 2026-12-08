@@ -1,0 +1,14 @@
+title: "Drone Workbench: DJI Mini 4 Pro Repair Log"
+description: "DIY DJI Mini 4 Pro repair: arm hinge replacement, top and bottom shell teardown, gimbal stuck fix. Step-by-step photos."
+theme: jekyll-theme-primer
+lang: en
+author: Adama Zouma
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+exclude:
+  - originals/
