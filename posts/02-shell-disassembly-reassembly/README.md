@@ -22,7 +22,10 @@ By Adama Zouma  |  8 December 2026
 
 ## 02 · Bottom shell off
 
-- Covers the downward cameras, range sensor and light.
+- Covers (manual p.14, p.57):
+  - **Downward vision system**: 2 cameras
+  - **3D infrared sensing system**: emitter and receiver
+  - **Auxiliary light**
 - Worked around the seam slowly.
 - Don't press on the sensor lenses.
 - Check for hidden screws or clips before lifting.
@@ -33,8 +36,9 @@ By Adama Zouma  |  8 December 2026
 
 ## 03 · Front shell and gimbal
 
-- Front pieces surround the gimbal.
+- Front pieces surround the gimbal and the **omnidirectional vision system** (4 cameras, p.57).
 - Watch the small tabs and flex cables.
+- Don't push the gimbal. Impacts can damage it (p.71).
 - ⚠️ Clip release direction not recorded.
 
 | ![](images/shell-05.jpg) | ![](images/shell-06.jpg) |
@@ -65,7 +69,9 @@ By Adama Zouma  |  8 December 2026
 
 ## 06 · Bottom shell on
 
-- Check the downward sensors and light first.
+- Check the downward cameras, infrared sensor and auxiliary light first.
+- Clean sensor glass with a soft cloth. No alcohol (p.59).
+- Damaged sensor lens → contact DJI Support (p.59).
 - Engage rear and side tabs, then the front.
 - Keep camera and sensor openings clear.
 - Each screw back in its own hole.
@@ -82,7 +88,7 @@ By Adama Zouma  |  8 December 2026
 - ✅ Live video
 - ✅ Motors start (no propellers)
 - ❌ Gimbal-stuck warning
-- To do: flight test and structural check.
+- To do: flight test and structural check. See [Part 01 → Next steps](../01-front-arm-hinge-replacement/README.md#next-steps).
 
 | ![](images/shell-13.jpg) | ![](images/shell-14.jpg) |
 |:---:|:---:|
@@ -94,7 +100,12 @@ By Adama Zouma  |  8 December 2026
   - Gimbal fault
   - Damaged arm
   - Hinge
-- ⚠️ Screw sizes, torque and clip order not verified.
+- ⚠️ Screw sizes, torque and clip order not verified. The user manual doesn't cover teardown.
+- Remove the battery before any servicing. Don't clean with a wet cloth; liquid can short the electronics (manual p.119).
+
+### Reference
+
+- [DJI Mini 4 Pro User Manual v1.4](../../manuals/DJI_Mini_4_Pro_User_Manual_v1.4_EN.pdf)
 
 ---
 

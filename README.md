@@ -2,7 +2,7 @@
 
 My DJI journey: repair and build log.
 
-Current drone: **DJI Mini 4 Pro**
+Current drone: **DJI Mini 4 Pro** · under 249 g · 34 min flight · 48 MP 1/1.3" camera
 
 ![DJI Mini 4 Pro on the bench](posts/01-front-arm-hinge-replacement/images/hinge-02.jpg)
 
@@ -26,10 +26,13 @@ Current drone: **DJI Mini 4 Pro**
 
 ## To do
 
-- [ ] Fix gimbal
+- [ ] Fix gimbal (recenter, calibrate)
+- [ ] Check IMU and compass
+- [ ] Check vision sensors
 - [ ] Inspect rear arm
-- [ ] Test sensors and IMU
-- [ ] First flight
+- [ ] Pre-flight checklist, first hover
+
+Details: [Next steps](posts/01-front-arm-hinge-replacement/README.md#next-steps)
 
 ## Add a post
 

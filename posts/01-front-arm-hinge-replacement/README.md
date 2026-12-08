@@ -39,6 +39,7 @@ By Adama Zouma  |  December 2026
 - Photograph each layer.
 - Group screws by location.
 - Use plastic tools on clips.
+- Use your own precision driver. DJI's included screwdriver is for propellers only (manual p.63).
 - ⚠️ Screw sizes and torque not verified. Don't mix screws.
 
 ## 02 · Opening the drone
@@ -73,6 +74,7 @@ By Adama Zouma  |  December 2026
 - Don't trap or stretch wires.
 - Check the arm folds and locks.
 - ⚠️ Part number, screws and torque not verified.
+- ⚠️ DJI recommends genuine or DJI-authorized parts only (manual p.23).
 - ⚠️ Inspect or replace a damaged arm or chassis before flying.
 
 ## 04 · Closing the shell
@@ -107,10 +109,24 @@ By Adama Zouma  |  December 2026
 
 ### Tips
 
+- Before power-on (manual p.11):
+  - Remove the gimbal protector.
+  - Unfold rear arms first, then front arms.
+  - Otherwise the self-check can fail.
 - Test on a hard, clean surface, not carpet.
 - No propellers.
 - Stop motors quickly.
 - ⚠️ Motor speed, vibration and current not measured.
+
+### Status lights (manual p.49)
+
+| Light | Meaning |
+|---|---|
+| Red, yellow, green alternating | Self-check |
+| Green, 2 blinks repeating | Vision systems on |
+| Yellow, slow | ATTI mode (no GNSS or vision) |
+| Red and yellow alternating | Compass needs calibration |
+| Solid red | Critical error |
 
 ## 06 · Results
 
@@ -123,12 +139,42 @@ By Adama Zouma  |  December 2026
 | Vision sensors / IMU | ❓ Not checked |
 | Structure / flight | ❓ Not checked; not cleared to fly |
 
+### Why the gimbal may be stuck (manual p.71–72)
+
+- Gimbal motor enters **protection mode** if blocked or hit hard.
+- A crash can damage precision parts inside the gimbal.
+- Gimbal protector left on at power-on.
+- Force on the gimbal while powered on.
+
 ### Next steps
 
-- Battery out: check gimbal clearance, cables and mounting.
-- Don't force the gimbal.
-- Then run gimbal calibration in DJI Fly.
-- Inspect arm and hinge before flying.
+**1. Gimbal**
+- [ ] Battery out. Check gimbal clearance, flex cable and mounting.
+- [ ] Don't force the gimbal by hand.
+- [ ] Power on flat, protector off, arms unfolded (p.11).
+- [ ] DJI Fly → Settings → Control → **Recenter Gimbal** (p.71).
+- [ ] DJI Fly → Settings → Control → Gimbal Settings → **Gimbal Calibration** (p.100).
+- [ ] Still stuck → contact DJI Support (gimbal may be damaged).
+
+**2. Sensors**
+- [ ] DJI Fly → Settings → Safety → **Sensors**: check IMU and compass, calibrate if needed (p.99).
+- [ ] Watch status lights at power-on (table above).
+- [ ] Clean vision and infrared sensor glass, soft cloth, no alcohol (p.59).
+- [ ] Turn on **Display Radar Map** (Settings → Safety) and check it reacts to nearby objects (p.99).
+
+**3. Battery and firmware**
+- [ ] DJI Fly → Settings → Safety → **Battery**: check cell status and charge count (p.99).
+- [ ] Update firmware if DJI Fly prompts (p.13).
+
+**4. Structure**
+- [ ] Check every part after a crash (p.118).
+- [ ] Inspect rear arm, hinge and arm locks.
+
+**5. Before first flight**
+- [ ] Fit propellers with DJI's screwdriver. Screws flush, spin by hand, no resistance (p.63).
+- [ ] Full pre-flight checklist (p.22–23).
+- [ ] Short Auto Takeoff hover (~1.2 m) in an open area (p.23).
+- [ ] Post-flight inspection (p.118).
 
 ### Lessons
 
@@ -139,6 +185,7 @@ By Adama Zouma  |  December 2026
 ### Reference
 
 - My photos and bench tests.
+- [DJI Mini 4 Pro User Manual v1.4](../../manuals/DJI_Mini_4_Pro_User_Manual_v1.4_EN.pdf).
 - How-FixIT DJI Mini 4 Pro repair video (not fully reviewed).
 
 ---
