@@ -1,101 +1,101 @@
 [← All posts](../../README.md)
 
-# DJI Mini 4 Pro — Top and bottom shell disassembly and reassembly
+# DJI Mini 4 Pro — Top and bottom shell
 
-Adama Zouma  |  8 December 2026  |  Part 02
+*Disassembly and reassembly*
 
-- Second article in my DJI Mini 4 Pro repair series.
-- Focus: opening and reassembling the housing (not the hinge replacement).
-- ⚠️ This is a photo record of my repair, not an official service manual.
+By Adama Zouma  |  8 December 2026  |  Part 02
 
-## 01 · Preparation and external inspection
+- Part 2 of my Mini 4 Pro repair.
+- Focus: opening and closing the shell.
+- ⚠️ Personal repair log, not a service manual.
 
-- Removed the battery and propellers.
-- Examined the housing seams.
-- Kept screws grouped by location. Similar-looking screws aren't necessarily interchangeable.
+## 01 · Preparation
+
+- Battery and propellers off.
+- Checked the shell seams.
+- Grouped screws by location. Look-alike screws may differ.
 
 | ![](images/shell-01.jpg) | ![](images/shell-02.jpg) |
 |:---:|:---:|
-| *Tools and removed fasteners* | *External housing and arm joints* |
+| *Tools and screws* | *Shell and arm joints* |
 
-## 02 · Bottom shell disassembly
+## 02 · Bottom shell off
 
-- The underside cover surrounds the downward cameras, ranging sensor and auxiliary light.
-- Worked around the shell seam carefully.
-- Avoided pressing on the sensor lenses.
-- Checked for remaining screws or clips before lifting the cover.
+- Covers the downward cameras, range sensor and light.
+- Worked around the seam slowly.
+- Don't press on the sensor lenses.
+- Check for hidden screws or clips before lifting.
 
 | ![](images/shell-03.jpg) | ![](images/shell-04.jpg) |
 |:---:|:---:|
-| *Underside cover during opening* | *Exposed underside frame and sensor area* |
+| *Opening the bottom cover* | *Underside and sensors* |
 
-## 03 · Front housing and gimbal clearance
+## 03 · Front shell and gimbal
 
-- The front shell pieces surround the camera gimbal.
-- Watch the small plastic tabs and nearby flexible cables while opening.
-- ⚠️ The photos show the exposed front assembly, not the release direction of every clip.
+- Front pieces surround the gimbal.
+- Watch the small tabs and flex cables.
+- ⚠️ Clip release direction not recorded.
 
 | ![](images/shell-05.jpg) | ![](images/shell-06.jpg) |
 |:---:|:---:|
-| *Front housing opened around the gimbal* | *Gimbal and surrounding shell structure* |
+| *Front shell open* | *Gimbal and shell* |
 
-## 04 · Top shell disassembly and internal inspection
+## 04 · Top shell off
 
-- With the upper housing open, inspected the internal electronics, cable routing and central board area.
-- Didn't pull on connectors.
-- Didn't disturb thermal interfaces unnecessarily.
-- ⚠️ The photos show access to the electronics, not a full board-removal procedure.
+- Inspected the board, electronics and cables.
+- Don't pull connectors.
+- Don't disturb thermal pads.
+- ⚠️ Board removal not covered.
 
 | ![](images/shell-07.jpg) | ![](images/shell-08.jpg) |
 |:---:|:---:|
-| *Upper housing opened; internal assembly visible* | *Closer view of internal electronics* |
+| *Top shell open* | *Electronics close-up* |
 
-## 05 · Top housing reassembly
+## 05 · Top shell on
 
-- Returned the housing pieces to their original positions.
-- Checked cable clearance.
-- Checked the shell lines up around the arm joints and front sensors.
-- The shell should seat on its own. Don't use screws to force a misaligned clip into place.
+- Refit pieces in their original spots.
+- Keep cables clear.
+- Align around the arms and front sensors.
+- Shell should seat on its own. Don't force it with screws.
 
 | ![](images/shell-09.jpg) | ![](images/shell-10.jpg) |
 |:---:|:---:|
-| *Housing alignment during reassembly* | *Front shell seam and arm fastener* |
+| *Aligning the shell* | *Front seam and arm screw* |
 
-## 06 · Bottom housing reassembly
+## 06 · Bottom shell on
 
-- Checked the downward sensor assembly and auxiliary light before fitting the bottom cover.
-- Engage the rear and side tabs first, then seat the front edges.
-- Checked the camera and sensor openings were clear.
-- Put each screw back in its original location.
+- Check the downward sensors and light first.
+- Engage rear and side tabs, then the front.
+- Keep camera and sensor openings clear.
+- Each screw back in its own hole.
 
 | ![](images/shell-11.jpg) | ![](images/shell-12.jpg) |
 |:---:|:---:|
-| *Downward sensors and auxiliary light exposed* | *Bottom cover positioned over the frame* |
+| *Downward sensors and light* | *Bottom cover in place* |
 
-## 07 · Final seating and functional checks
+## 07 · Final check
 
-- Seated the bottom cover and inspected the front seams.
-- Fitted the remaining matching screws.
-- Result:
-  - ✅ Boots
-  - ✅ Connects to the controller
-  - ✅ Live video
-  - ✅ Motors start (no propellers)
-  - ❌ DJI Fly shows a gimbal-stuck warning
-- Still to do: flight test and structural inspection.
+- Seams checked, screws in.
+- ✅ Boots
+- ✅ Controller link
+- ✅ Live video
+- ✅ Motors start (no propellers)
+- ❌ Gimbal-stuck warning
+- To do: flight test and structural check.
 
 | ![](images/shell-13.jpg) | ![](images/shell-14.jpg) |
 |:---:|:---:|
-| *Bottom cover and front seams after assembly* | *Powered drone during unloaded motor test* |
+| *Closed up* | *Motor test, powered on* |
 
-### Safety notes
+### Safety
 
-- ⚠️ Don't fly until all of these are resolved and every preflight check passes:
-  - the gimbal fault
-  - the damaged arm
-  - the hinge
-- ⚠️ Screw dimensions, torque values and the exact clip-release order were not verified.
+- ⚠️ Don't fly until fixed:
+  - Gimbal fault
+  - Damaged arm
+  - Hinge
+- ⚠️ Screw sizes, torque and clip order not verified.
 
 ---
 
-Previous: [Part 01 — Disassembly, front-arm hinge replacement and post-repair testing](../01-front-arm-hinge-replacement/README.md)
+Previous: [Part 01 — Hinge replacement and testing](../01-front-arm-hinge-replacement/README.md)

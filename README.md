@@ -16,8 +16,8 @@ Each post is a photo record of what I did, what worked and what's still open. Th
 
 | # | Date | Post |
 |---|---|---|
-| 01 | 2026-12-08 | [Inside the DJI Mini 4 Pro: disassembly, front-arm hinge replacement and post-repair testing](posts/01-front-arm-hinge-replacement/README.md) |
-| 02 | 2026-12-08 | [Top and bottom shell disassembly and reassembly](posts/02-shell-disassembly-reassembly/README.md) |
+| 01 | 2026-12-08 | [Hinge replacement and testing](posts/01-front-arm-hinge-replacement/README.md) |
+| 02 | 2026-12-08 | [Shell disassembly and reassembly](posts/02-shell-disassembly-reassembly/README.md) |
 
 ## Open items
 

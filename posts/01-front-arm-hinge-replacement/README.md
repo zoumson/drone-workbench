@@ -2,148 +2,145 @@
 
 # Inside the DJI Mini 4 Pro
 
-*Disassembly, front-arm hinge replacement and post-repair testing*
+*Disassembly, front-arm hinge replacement and testing*
 
 By Adama Zouma  |  December 2026
 
-- Damage to the front arm of my DJI Mini 4 Pro, so I opened it up to look at the folding hinge.
-- I documented the repair myself.
-- Goal: restore the mechanical assembly without replacing electronics that still work.
-- Then test the aircraft one subsystem at a time.
+- Front arm damaged; replaced the broken hinge.
+- Goal: fix the mechanics, keep the working electronics.
+- Tested each subsystem after.
 
 | ![](images/hinge-01.jpg) | ![](images/hinge-02.jpg) |
 |:---:|:---:|
-| *Initial inspection of the arm joint.* | *Reassembled aircraft during a propeller-free bench test.* |
+| *Damaged arm joint* | *Reassembled, bench test without propellers* |
 
-### Where the repair stands
+### Status
 
 - ✅ Boots
-- ✅ Connects to the controller
-- ✅ Sends live video
-- ✅ Starts its motors
-- ❌ Gimbal-stuck warning still open
-- ⚠️ This is a repair journal, not a certified service procedure. The repair is not finished and the drone is not cleared to fly.
+- ✅ Controller link
+- ✅ Live video
+- ✅ Motors start
+- ❌ Gimbal-stuck warning
+- ⚠️ Not cleared to fly. Personal repair log, not a service manual.
 
-## 01 · Preparation and inspection
+## 01 · Preparation
 
-- Examined the damaged joint.
-- Organized the small fasteners and tools.
-- The folding arm, hinge, surrounding shell and wiring each need checking separately.
+- Inspected the damaged joint.
+- Sorted tools and screws.
+- Check arm, hinge, shell and wiring separately.
 
 | ![](images/hinge-03.jpg) | ![](images/hinge-04.jpg) |
 |:---:|:---:|
-| *Precision driver and small hardware.* | *Inspection around the folding joint.* |
+| *Driver and screws* | *Folding joint* |
 
-### Workshop notes
+### Tips
 
-- Remove the battery and propellers before disassembly.
+- Remove battery and propellers first.
 - Photograph each layer.
-- Keep screws grouped by location.
-- Use plastic opening tools around clips.
-- ⚠️ Screw dimensions and tightening torque were not verified. Don't swap screws based on looks alone.
+- Group screws by location.
+- Use plastic tools on clips.
+- ⚠️ Screw sizes and torque not verified. Don't mix screws.
 
-## 02 · Opening the aircraft
+## 02 · Opening the drone
 
-- Reaching the hinge means opening the housing.
-- You work around the camera, vision sensors and internal frame.
-- Photos: the shell being separated and the electronics exposed.
+- Open the housing to reach the hinge.
+- Work around the camera, sensors and frame.
 
 | ![](images/hinge-05.jpg) | ![](images/hinge-06.jpg) |
 |:---:|:---:|
-| *Lower shell being separated.* | *Internal electronics and frame exposed.* |
+| *Separating the lower shell* | *Electronics exposed* |
 
-### Workshop notes
+### Tips
 
-- Release clips gently. Don't pull the shell apart.
-- Protect the gimbal and flexible cables.
-- Note connector positions before disconnecting anything.
-- ⚠️ The exact connector-removal order isn't shown in these photos.
+- Release clips gently. Don't pry the shell.
+- Protect the gimbal and flex cables.
+- Note connector positions before unplugging.
+- ⚠️ Connector removal order not recorded.
 
 ## 03 · Hinge replacement
 
-- Main task: restore the front-arm folding joint.
-- Examined the hinge assembly and how it attaches to the arm and chassis.
-- Seated the arm back into position.
+- Removed the broken hinge.
+- Fitted the new one to the arm and chassis.
+- Seated the arm.
 
 | ![](images/hinge-07.jpg) | ![](images/hinge-08.jpg) |
 |:---:|:---:|
-| *Exposed metal hinge at the arm root.* | *Arm seated with its side fastener visible.* |
+| *Hinge at the arm root* | *Arm seated, side screw visible* |
 
-### Workshop notes
+### Tips
 
-- Check the new hinge's orientation against the original and the opposite arm.
-- Make sure wiring isn't trapped or stretched.
-- Check the joint folds and locks correctly.
-- ⚠️ Part number, fastener specs and torque were not verified.
-- ⚠️ A damaged arm or chassis must be replaced or professionally inspected before flight.
+- Match hinge orientation to the original and the opposite arm.
+- Don't trap or stretch wires.
+- Check the arm folds and locks.
+- ⚠️ Part number, screws and torque not verified.
+- ⚠️ Inspect or replace a damaged arm or chassis before flying.
 
-## 04 · Reassembling the shell
+## 04 · Closing the shell
 
-- With the arm back in place, I refitted in this order:
+- Refit in order:
   1. Front covers
-  2. Lower vision assembly
+  2. Lower vision sensors
   3. Bottom shell
-- Key alignment points: the sensor openings and gimbal clearance.
+- Align around the sensors and gimbal.
 
 | ![](images/hinge-09.jpg) | ![](images/hinge-10.jpg) |
 |:---:|:---:|
-| *Downward sensor assembly before closing.* | *Lower cover seated around sensors and gimbal.* |
+| *Downward sensors* | *Bottom cover seated* |
 
-### Workshop notes
+### Tips
 
-- Route cables clear of clips and screw bosses.
-- Align the cover before tightening. Don't use screws to pull a misaligned shell together.
-- Inspect the front gimbal opening and all seams.
-- ⚠️ The rear arm also shows visible damage in the photos and needs a structural inspection.
+- Keep cables clear of clips and screw posts.
+- Align the cover first. Don't force it with screws.
+- Check the gimbal opening and seams.
+- ⚠️ Rear arm also damaged; needs inspection.
 
-## 05 · Power-on and motor checks
+## 05 · Power-on test
 
-- Inserted the battery and powered on the aircraft.
-- Connected the remote controller.
-- Live camera video appeared.
-- Ran a short motor-start test with all propellers removed.
+- Battery in, power on.
+- Controller connected.
+- Live video OK.
+- Motors started, no propellers.
 
 | ![](images/hinge-11.jpg) | ![](images/hinge-12.jpg) |
 |:---:|:---:|
-| *Battery indicators illuminated.* | *Live camera feed with Gimbal stuck warning.* |
+| *Battery LEDs on* | *Live feed, gimbal-stuck warning* |
 
-### Workshop notes
+### Tips
 
-- Bench test on a clean, hard surface, not carpet.
-- Keep propellers removed.
-- Stop motors promptly.
-- ⚠️ Motors started, but speed, vibration, current and performance under load were not measured.
+- Test on a hard, clean surface, not carpet.
+- No propellers.
+- Stop motors quickly.
+- ⚠️ Motor speed, vibration and current not measured.
 
-## 06 · Results and next steps
+## 06 · Results
 
-| Subsystem | Observed status |
+| Subsystem | Status |
 |---|---|
-| Power-on and controller link | Passed initial check |
-| Camera and battery telemetry | Live video; 100% displayed |
-| Motor startup | Observed; individual performance unverified |
-| Gimbal | Gimbal stuck warning |
-| Vision sensors / IMU | Not verified |
-| Mechanical integrity / flight | Not verified; no flight clearance |
+| Power and controller link | ✅ Pass |
+| Camera and battery | ✅ Live video, 100% battery |
+| Motors | ✅ Start; performance not checked |
+| Gimbal | ❌ Stuck warning |
+| Vision sensors / IMU | ❓ Not checked |
+| Structure / flight | ❓ Not checked; not cleared to fly |
 
-### What I would check next
+### Next steps
 
-- With the battery removed, inspect gimbal clearance, cable routing and mounting.
+- Battery out: check gimbal clearance, cables and mounting.
 - Don't force the gimbal.
-- Once nothing is physically blocking it, run gimbal calibration and diagnostics in DJI Fly.
-- Have the damaged arm and hinge inspected before fitting propellers or flying.
+- Then run gimbal calibration in DJI Fly.
+- Inspect arm and hinge before flying.
 
-### Lessons from the repair
+### Lessons
 
-- A successful boot is only the first milestone.
-- Mechanical integrity, electrical connections and sensors each need their own checks.
-- Documenting each stage makes troubleshooting easier.
-- It also helps tell new assembly problems apart from damage caused by the original crash.
+- Booting is only step one.
+- Test mechanics, wiring and sensors separately.
+- Photos at each step make faults easier to trace.
 
 ### Reference
 
-- My own repair photos and bench-test observations.
-- A How-FixIT DJI Mini 4 Pro disassembly and repair video was playing during the work. I didn't review its full procedure for this article.
+- My photos and bench tests.
+- How-FixIT DJI Mini 4 Pro repair video (not fully reviewed).
 
 ---
 
-Next: [Part 02 — Top and bottom shell disassembly and reassembly](../02-shell-disassembly-reassembly/README.md)
+Next: [Part 02 — Shell disassembly and reassembly](../02-shell-disassembly-reassembly/README.md)
