@@ -29,5 +29,5 @@ defaults:
       path: "posts/dji-mini-4-pro-gimbal-fault"
     values:
       title: "DJI Mini 4 Pro Gimbal Error: Fault Investigation"
-      description: "DJI Mini 4 Pro gimbal error after a crash: hover test, damaged dampers and side cover, suspected flex cable fault, replacement parts and next steps."
+      description: "DJI Mini 4 Pro gimbal error after a crash: failed gimbal calibration, hover test, damaged dampers and side cover, suspected flex cable fault and next steps."
       image: /posts/dji-mini-4-pro-gimbal-fault/images/gimbal-01.jpg

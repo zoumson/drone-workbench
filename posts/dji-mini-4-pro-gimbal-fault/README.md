@@ -6,19 +6,18 @@
 
 By Adama Zouma  |  11 December 2026
 
-Why my DJI Mini 4 Pro shows a gimbal error after a crash and arm hinge repair: hover test, damaged dampers and side cover, possible flex cable fault, replacement parts and next steps.
+Why my DJI Mini 4 Pro shows a gimbal error after a crash and arm hinge repair: failed gimbal calibration, hover test, damaged dampers and side cover, possible flex cable fault, and next steps.
 
-- After the hinge repair (NT$285): powers on, live video OK, gimbal not working.
-- Did a brief hover test, then inspected the camera mount.
+- After the front arm hinge repair: powers on, live video OK, gimbal not working.
+- Tried calibration first, then a brief hover, then inspected the gimbal mount.
 - ⚠️ Root cause not confirmed. Personal repair log, not a service manual.
 
 ## 01 · Functional findings
 
-- Lifted off and hovered briefly.
-- DJI Fly showed **Gimbal error**.
-- Pitch dial didn't respond normally.
-- Camera sometimes tilted up or down on its own, or when the drone was moved.
-- Changing surface didn't help.
+1. **Calibration:** auto and manual gimbal calibration both failed. Camera looked stuck. A flat table didn't help.
+2. **Handheld:** moving the drone by hand made the camera tilt up and down. No left/right movement seen.
+3. **Hover:** camera stayed fixed down or up, or tilted on its own. Controller couldn't reliably move it. DJI Fly showed **Gimbal error**.
+4. **Next:** inspect the gimbal mount, housing and connections.
 
 | ![DJI Mini 4 Pro controller showing gimbal error](images/gimbal-01.jpg) | ![DJI Mini 4 Pro brief hover test after repair](images/gimbal-02.jpg) |
 |:---:|:---:|
@@ -27,47 +26,75 @@ Why my DJI Mini 4 Pro shows a gimbal error after a crash and arm hinge repair: h
 - Propulsion and video worked during the test.
 - ⚠️ This doesn't prove flight safety, or that the gimbal motors, feedback sensors and cables are healthy.
 
-## 02 · Mechanical inspection
+## 02 · Calibration evidence
 
-- Gimbal vibration dampers damaged or displaced.
+- Compass calibration: ✅ passed.
+- Gimbal calibration: ❌ failed.
+- Separate subsystems. A good compass says nothing about the gimbal.
+
+| ![DJI Mini 4 Pro gimbal stuck warning in DJI Fly](images/gimbal-03.jpg) | ![DJI Mini 4 Pro compass calibration procedure](images/gimbal-04.jpg) |
+|:---:|:---:|
+| *Initial warning: Gimbal stuck* | *Compass calibration procedure* |
+
+| ![DJI Mini 4 Pro compass calibration succeeded](images/gimbal-05.jpg) | ![DJI Fly Control settings with Gimbal Calibration](images/gimbal-06.jpg) |
+|:---:|:---:|
+| *Compass calibration succeeded* | *DJI Fly → Control → Gimbal Calibration* |
+
+## 03 · Gimbal calibration attempts
+
+- **Auto:** failed, recalibration offered.
+- **Manual** (horizontal and yaw adjustment): control not restored.
+- Different surface (wood): fault stayed.
+
+| ![DJI Mini 4 Pro gimbal calibration menu, Auto and Manual](images/gimbal-07.jpg) | ![DJI Mini 4 Pro gimbal calibration failed](images/gimbal-08.jpg) |
+|:---:|:---:|
+| *Calibration menu: Auto and Manual* | *Calibration failed, recalibration offered* |
+
+| ![DJI Mini 4 Pro manual gimbal horizontal and yaw adjustment](images/gimbal-09.jpg) | ![DJI Mini 4 Pro calibration retry on a wooden surface](images/gimbal-10.jpg) |
+|:---:|:---:|
+| *Manual horizontal and yaw adjustment* | *Retry on wood, fault stayed* |
+
+## 04 · Mechanical inspection
+
+- Vibration dampers torn or displaced.
 - White side cover deformed and cracked.
-- These parts hold and protect the gimbal.
-- A displaced mount or bent cover can block movement or strain the wiring.
+- One side of the gimbal looks lifted or unevenly seated.
+- Damaged damper → assembly can shift.
+- Bent cover → less clearance.
+- Either can block movement or strain wiring, and so fail calibration.
+- ⚠️ Cause of the uneven seating not verified.
 
-| ![DJI Mini 4 Pro gimbal damper and side cover close-up](images/gimbal-03.jpg) | ![DJI Mini 4 Pro damaged white side cover](images/gimbal-04.jpg) |
+| ![DJI Mini 4 Pro gimbal damper and side cover close-up](images/gimbal-11.jpg) | ![DJI Mini 4 Pro damaged white side cover](images/gimbal-12.jpg) |
 |:---:|:---:|
 | *Damper and side cover close-up* | *Damage to white housing* |
 
-## 03 · Suspected electrical fault
+## 05 · Suspected electrical fault
 
-- Gimbal motor flex cable or connectors may be damaged (crash or disassembly).
+- Alternative: gimbal motor flex cable or connector damaged or loose (crash or disassembly).
 - Motor or position-feedback fault also possible.
-- Live video doesn't rule out a separate gimbal control fault.
+- Up/down movement doesn't prove every axis works.
+- Live video doesn't rule out a gimbal control fault.
+- Order: check mechanical interference first, then electrical if the error stays.
 - ⚠️ No electrical fault confirmed yet.
 
-| ![DJI Mini 4 Pro gimbal motor with flex connections](images/gimbal-05.jpg) | ![DJI Mini 4 Pro gimbal mounting area](images/gimbal-06.jpg) |
+| ![DJI Mini 4 Pro gimbal motor with flex connections](images/gimbal-13.jpg) | ![DJI Mini 4 Pro gimbal mounting area](images/gimbal-14.jpg) |
 |:---:|:---:|
 | *Candidate gimbal motor with flex connections* | *Gimbal mounting area inspected* |
 
-## 04 · Replacement parts
+## 06 · Replacement parts
 
-Shopee search terms. Prices are listing snapshots, not checkout totals.
+| Part | Notes |
+|---|---|
+| Vibration dampers | Mini 4 Pro pair: left 3-hole, right 4-hole. Short version. Long tabs are fitting aids, trimmed after. |
+| Body side cover | Left cover is a guess. Confirm against aircraft orientation and the original part. |
+| Gimbal flex cable | Must be Mini 4 Pro. The Phantom 4/4A cable found earlier is wrong. Match connector layout and part number. |
+| Gimbal motor | Replace only after the faulty axis and compatibility are confirmed. |
 
-| Part | Search (Chinese) | Listing | Notes |
-|---|---|---|---|
-| Vibration dampers | 雲台減震球 / 雲台減震橡膠 | NT$236 | Left 3-hole + right 4-hole pair, short version. Long tabs are fitting aids, trimmed after. |
-| Body side cover | 機身側蓋 / 左右側蓋 | NT$326 | Left cover is a guess. Confirm with seller using photos and orientation. |
-| Gimbal flex cable | 雲台排線 / 雲台馬達排線 | — | Must be Mini 4 Pro. The Phantom 4/4A cable found earlier is wrong. Match connector layout and part number. |
-| Gimbal motor | 雲台馬達 | NT$374 | Don't buy until the faulty axis and fit are confirmed. |
-
-| ![DJI Mini 4 Pro gimbal damper pair listing](images/gimbal-07.jpg) | ![DJI Mini 4 Pro body side cover listing](images/gimbal-08.jpg) |
+| ![DJI Mini 4 Pro gimbal vibration damper pair](images/gimbal-15.jpg) | ![DJI Mini 4 Pro body side covers](images/gimbal-16.jpg) |
 |:---:|:---:|
-| *Short damper pair listing* | *Body side cover listing* |
+| *Vibration damper pair (short)* | *Body side covers* |
 
-- Dampers + side cover: **NT$562**, if listed prices apply to the chosen variants.
-- ⚠️ Shipping, discounts and exact fit not verified.
-
-## 05 · Next steps
+## 07 · Next steps
 
 1. Power off. Remove battery and propellers. Photograph cable routing and connector orientation.
 2. Inspect both dampers, side covers and gimbal arms: tears, distortion, rubbing, loose screws. Check the repaired arm and propellers for leftover crash damage.
@@ -77,11 +104,12 @@ Shopee search terms. Prices are listing snapshots, not checkout totals.
    - DJI Fly error details
    - Gimbal self-test
    - Pitch dial response
-   - Gimbal calibration, if available and movement is free (see [Part 01 → Next steps](../dji-mini-4-pro-arm-hinge-replacement/README.md#next-steps))
+   - Auto calibration again, then manual, once movement is free
+   - Record results for pitch, roll and yaw
 6. Still faulty → isolate the axis, check motor and feedback, or use a specialist repair. Full camera replacement is a last resort; may need calibration or pairing.
 7. ⚠️ Don't fly until the gimbal error is fixed and structure, propulsion and sensors are checked. Any later test flight: permitted open area, away from people, vehicles and buildings.
 
-## 06 · Validation checklist
+## 08 · Validation checklist
 
 - [ ] No gimbal error at startup
 - [ ] Smooth self-test, calibration succeeds
@@ -92,13 +120,14 @@ Shopee search terms. Prices are listing snapshots, not checkout totals.
 ### Status
 
 - ✅ Hinge replaced
+- ✅ Compass calibration
 - ✅ Brief hover
-- ❌ Gimbal error, repair pending
+- ❌ Gimbal calibration fails, gimbal error
 - ❓ Root cause not confirmed
 
 ### Reference
 
-- My photos, hover test and Shopee listings (screenshots December 2026).
+- My photos, calibration screens and hover test.
 
 ---
 
