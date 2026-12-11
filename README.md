@@ -8,8 +8,8 @@ Current drone: **DJI Mini 4 Pro** · under 249 g · 34 min flight · 48 MP 1/1.3
 
 ## Status
 
-- ✅ Boots, controller, video, motors
-- ❌ Gimbal stuck
+- ✅ Boots, controller, video, motors, brief hover
+- ❌ Gimbal error: dampers and side cover damaged, flex cable suspected
 - ⚠️ Not cleared to fly
 
 ## Posts
@@ -18,6 +18,7 @@ Current drone: **DJI Mini 4 Pro** · under 249 g · 34 min flight · 48 MP 1/1.3
 |---|---|---|
 | 01 | 2026-12-08 | [DJI Mini 4 Pro Arm Hinge Replacement](posts/dji-mini-4-pro-arm-hinge-replacement/README.md) |
 | 02 | 2026-12-08 | [DJI Mini 4 Pro Teardown: Top and Bottom Shell](posts/dji-mini-4-pro-teardown-shell/README.md) |
+| 03 | 2026-12-11 | [DJI Mini 4 Pro Gimbal Error: Fault Investigation](posts/dji-mini-4-pro-gimbal-fault/README.md) |
 
 ## Manual
 
@@ -25,7 +26,7 @@ Current drone: **DJI Mini 4 Pro** · under 249 g · 34 min flight · 48 MP 1/1.3
 
 ## To do
 
-- [ ] Fix gimbal (recenter, calibrate)
+- [ ] Fix gimbal: replace dampers and side cover, check flex cable, calibrate ([Part 03](posts/dji-mini-4-pro-gimbal-fault/README.md#05--next-steps))
 - [ ] Check IMU and compass
 - [ ] Check vision sensors
 - [ ] Inspect rear arm

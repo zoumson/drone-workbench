@@ -112,3 +112,5 @@ How to open and close the top and bottom shell of a DJI Mini 4 Pro: a photo tear
 ---
 
 Previous: [Part 01 — DJI Mini 4 Pro Arm Hinge Replacement](../dji-mini-4-pro-arm-hinge-replacement/README.md)
+
+Next: [Part 03 — DJI Mini 4 Pro Gimbal Error: Fault Investigation](../dji-mini-4-pro-gimbal-fault/README.md)
