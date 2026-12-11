@@ -70,9 +70,9 @@ DJI Mini 4 Pro gimbal error after a crash and arm hinge repair: recenter and cal
 - Motor or position-feedback fault.
 - ⚠️ Not confirmed. Check mechanical first.
 
-| ![DJI Mini 4 Pro gimbal motor with flex connections](images/gimbal-13.jpg) | ![DJI Mini 4 Pro gimbal mounting area](images/gimbal-14.jpg) |
-|:---:|:---:|
-| *Gimbal motor and flex* | *Mounting area* |
+![DJI Mini 4 Pro gimbal mounting area](images/gimbal-14.jpg)
+
+*Gimbal mounting area*
 
 ## 05 · Parts
 
@@ -85,9 +85,9 @@ DJI Mini 4 Pro gimbal error after a crash and arm hinge repair: recenter and cal
 
 - ⚠️ DJI recommends genuine or DJI-authorized parts (p.23).
 
-| ![DJI Mini 4 Pro gimbal vibration damper pair](images/gimbal-15.jpg) | ![DJI Mini 4 Pro body side covers](images/gimbal-16.jpg) |
-|:---:|:---:|
-| *Dampers* | *Side covers* |
+| ![DJI Mini 4 Pro gimbal vibration damper pair](images/gimbal-15.jpg) | ![DJI Mini 4 Pro body side covers](images/gimbal-16.jpg) | ![DJI Mini 4 Pro gimbal motor with flex cable](images/gimbal-13.jpg) |
+|:---:|:---:|:---:|
+| *Vibration dampers* | *Side covers* | *Gimbal motor and flex* |
 
 ## 06 · Next steps
 
