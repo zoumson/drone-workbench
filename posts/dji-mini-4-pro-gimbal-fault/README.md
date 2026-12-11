@@ -28,29 +28,32 @@ DJI Mini 4 Pro gimbal error after a crash and arm hinge repair: recenter and cal
 
 ## 02 · What I tried
 
-| Action | Result |
-|---|---|
-| Recenter Gimbal (Settings → Control, p.71) | ❌ No change |
-| Gimbal calibration, Auto (p.100) | ❌ Failed |
-| Gimbal calibration, Manual | ❌ No control |
-| Flat table, then wood surface | ❌ No change |
-| Compass calibration | ✅ Passed (separate system) |
+| # | Step | Result |
+|:---:|---|---|
+| 1 | Power on | ❌ **Gimbal stuck** warning |
+| 2 | Compass calibration | Started |
+| 3 | Compass calibration | ✅ Passed (separate system) |
+| 4 | Settings → Control → **Recenter Gimbal** (p.71, p.100) | ❌ No change |
+| 5 | Gimbal Calibration: Auto / Manual | Started |
+| 6 | Auto calibration | ❌ Failed |
+| 7 | Manual (horizontal / yaw) | ❌ No control |
+| 8 | Retry on another surface (table, wood) | ❌ No change |
 
-| ![DJI Mini 4 Pro gimbal stuck warning in DJI Fly](images/gimbal-03.jpg) | ![DJI Mini 4 Pro compass calibration procedure](images/gimbal-04.jpg) |
+| ![Step 1: DJI Mini 4 Pro gimbal stuck warning in DJI Fly](images/gimbal-03.jpg) | ![Step 2: DJI Mini 4 Pro compass calibration](images/gimbal-04.jpg) |
 |:---:|:---:|
-| *Gimbal stuck warning* | *Compass calibration* |
+| *1 · Gimbal stuck warning* | *2 · Compass calibration* |
 
-| ![DJI Mini 4 Pro compass calibration succeeded](images/gimbal-05.jpg) | ![DJI Fly Control settings with Gimbal Calibration](images/gimbal-06.jpg) |
+| ![Step 3: DJI Mini 4 Pro compass calibration passed](images/gimbal-05.jpg) | ![Step 4: DJI Fly Control settings, Recenter Gimbal](images/gimbal-06.jpg) |
 |:---:|:---:|
-| *Compass passed* | *Settings → Control → Gimbal* |
+| *3 · Compass passed* | *4 · Recenter Gimbal* |
 
-| ![DJI Mini 4 Pro gimbal calibration menu, Auto and Manual](images/gimbal-07.jpg) | ![DJI Mini 4 Pro gimbal calibration failed](images/gimbal-08.jpg) |
+| ![Step 5: DJI Mini 4 Pro gimbal calibration menu, Auto and Manual](images/gimbal-07.jpg) | ![Step 6: DJI Mini 4 Pro gimbal calibration failed](images/gimbal-08.jpg) |
 |:---:|:---:|
-| *Auto / Manual* | *Calibration failed* |
+| *5 · Auto / Manual* | *6 · Auto failed* |
 
-| ![DJI Mini 4 Pro manual gimbal horizontal and yaw adjustment](images/gimbal-09.jpg) | ![DJI Mini 4 Pro calibration retry on a wooden surface](images/gimbal-10.jpg) |
+| ![Step 7: DJI Mini 4 Pro manual gimbal horizontal and yaw adjustment](images/gimbal-09.jpg) | ![Step 8: DJI Mini 4 Pro calibration retry on a wooden surface](images/gimbal-10.jpg) |
 |:---:|:---:|
-| *Manual horizontal / yaw* | *Retry on wood* |
+| *7 · Manual horizontal / yaw* | *8 · Retry on wood* |
 
 ## 03 · Mechanical damage
 
