@@ -10,7 +10,7 @@ Current drone: **DJI Mini 4 Pro** · under 249 g · 34 min flight · 48 MP 1/1.3
 
 - ✅ Boots, controller, video, motors, brief hover
 - ✅ Compass calibration
-- ❌ Gimbal error, calibration fails: dampers and side cover damaged, flex cable suspected
+- ❌ Gimbal error: recenter and calibration fail; dampers and side cover damaged, flex cable suspected
 - ⚠️ Not cleared to fly
 
 ## Posts
@@ -27,8 +27,8 @@ Current drone: **DJI Mini 4 Pro** · under 249 g · 34 min flight · 48 MP 1/1.3
 
 ## To do
 
-- [ ] Fix gimbal: replace dampers and side cover, check flex cable, calibrate ([Part 03](posts/dji-mini-4-pro-gimbal-fault/README.md#07--next-steps))
-- [ ] Check IMU and compass
+- [ ] Fix gimbal: replace dampers and side cover, check flex cable, calibrate ([Part 03](posts/dji-mini-4-pro-gimbal-fault/README.md#06--next-steps))
+- [ ] Calibrate IMU (compass passed)
 - [ ] Check vision sensors
 - [ ] Inspect rear arm
 - [ ] Pre-flight checklist, first hover

@@ -2,132 +2,116 @@
 
 # DJI Mini 4 Pro Gimbal Error: Fault Investigation
 
-*Part 03 · Post-crash gimbal findings and next steps*
+*Part 03 · Post-crash gimbal fault*
 
 By Adama Zouma  |  11 December 2026
 
-Why my DJI Mini 4 Pro shows a gimbal error after a crash and arm hinge repair: failed gimbal calibration, hover test, damaged dampers and side cover, possible flex cable fault, and next steps.
+DJI Mini 4 Pro gimbal error after a crash and arm hinge repair: recenter and calibration fail, dampers and side cover damaged, flex cable suspected.
 
-- After the front arm hinge repair: powers on, live video OK, gimbal not working.
-- Tried calibration first, then a brief hover, then inspected the gimbal mount.
+- ✅ Powers on, live video, compass calibration, brief hover
+- ❌ Gimbal error. Recenter and calibration fail.
 - ⚠️ Root cause not confirmed. Personal repair log, not a service manual.
 
-## 01 · Functional findings
+## 01 · Symptoms
 
-1. **Calibration:** auto and manual gimbal calibration both failed. Camera looked stuck. A flat table didn't help.
-2. **Handheld:** moving the drone by hand made the camera tilt up and down. No left/right movement seen.
-3. **Hover:** camera stayed fixed down or up, or tilted on its own. Controller couldn't reliably move it. DJI Fly showed **Gimbal error**.
-4. **Next:** inspect the gimbal mount, housing and connections.
+- DJI Fly: **Gimbal stuck**, then **Gimbal error**.
+- Pitch dial doesn't move the camera reliably.
+- Camera stays down or up, or tilts on its own.
+- Moved by hand: tilts up and down only. No left/right.
+- Normal: 3-axis gimbal, tilt −90° to +60° (manual p.70).
 
 | ![DJI Mini 4 Pro controller showing gimbal error](images/gimbal-01.jpg) | ![DJI Mini 4 Pro brief hover test after repair](images/gimbal-02.jpg) |
 |:---:|:---:|
-| *Controller showing gimbal error* | *Brief post-repair hover test* |
+| *Gimbal error* | *Brief hover* |
 
-- Propulsion and video worked during the test.
-- ⚠️ This doesn't prove flight safety, or that the gimbal motors, feedback sensors and cables are healthy.
+- ⚠️ Hover and video working don't prove the gimbal motors, sensors or cables are OK.
 
-## 02 · Calibration evidence
+## 02 · What I tried
 
-- Compass calibration: ✅ passed.
-- Gimbal calibration: ❌ failed.
-- Separate subsystems. A good compass says nothing about the gimbal.
+| Action | Result |
+|---|---|
+| Recenter Gimbal (Settings → Control, p.71) | ❌ No change |
+| Gimbal calibration, Auto (p.100) | ❌ Failed |
+| Gimbal calibration, Manual | ❌ No control |
+| Flat table, then wood surface | ❌ No change |
+| Compass calibration | ✅ Passed (separate system) |
 
 | ![DJI Mini 4 Pro gimbal stuck warning in DJI Fly](images/gimbal-03.jpg) | ![DJI Mini 4 Pro compass calibration procedure](images/gimbal-04.jpg) |
 |:---:|:---:|
-| *Initial warning: Gimbal stuck* | *Compass calibration procedure* |
+| *Gimbal stuck warning* | *Compass calibration* |
 
 | ![DJI Mini 4 Pro compass calibration succeeded](images/gimbal-05.jpg) | ![DJI Fly Control settings with Gimbal Calibration](images/gimbal-06.jpg) |
 |:---:|:---:|
-| *Compass calibration succeeded* | *DJI Fly → Control → Gimbal Calibration* |
-
-## 03 · Gimbal calibration attempts
-
-- **Auto:** failed, recalibration offered.
-- **Manual** (horizontal and yaw adjustment): control not restored.
-- Different surface (wood): fault stayed.
+| *Compass passed* | *Settings → Control → Gimbal* |
 
 | ![DJI Mini 4 Pro gimbal calibration menu, Auto and Manual](images/gimbal-07.jpg) | ![DJI Mini 4 Pro gimbal calibration failed](images/gimbal-08.jpg) |
 |:---:|:---:|
-| *Calibration menu: Auto and Manual* | *Calibration failed, recalibration offered* |
+| *Auto / Manual* | *Calibration failed* |
 
 | ![DJI Mini 4 Pro manual gimbal horizontal and yaw adjustment](images/gimbal-09.jpg) | ![DJI Mini 4 Pro calibration retry on a wooden surface](images/gimbal-10.jpg) |
 |:---:|:---:|
-| *Manual horizontal and yaw adjustment* | *Retry on wood, fault stayed* |
+| *Manual horizontal / yaw* | *Retry on wood* |
 
-## 04 · Mechanical inspection
+## 03 · Mechanical damage
 
 - Vibration dampers torn or displaced.
-- White side cover deformed and cracked.
-- One side of the gimbal looks lifted or unevenly seated.
-- Damaged damper → assembly can shift.
-- Bent cover → less clearance.
-- Either can block movement or strain wiring, and so fail calibration.
-- ⚠️ Cause of the uneven seating not verified.
+- White side cover cracked and bent.
+- One side of the gimbal sits higher.
+- Likely effect: gimbal blocked or wiring strained → calibration fails.
+- Manual: a collision can damage gimbal parts (p.71). A blocked gimbal or a hard hit can put a motor in **protection mode** (p.72).
 
 | ![DJI Mini 4 Pro gimbal damper and side cover close-up](images/gimbal-11.jpg) | ![DJI Mini 4 Pro damaged white side cover](images/gimbal-12.jpg) |
 |:---:|:---:|
-| *Damper and side cover close-up* | *Damage to white housing* |
+| *Damper and side cover* | *Cracked cover* |
 
-## 05 · Suspected electrical fault
+## 04 · Possible electrical fault
 
-- Alternative: gimbal motor flex cable or connector damaged or loose (crash or disassembly).
-- Motor or position-feedback fault also possible.
-- Up/down movement doesn't prove every axis works.
-- Live video doesn't rule out a gimbal control fault.
-- Order: check mechanical interference first, then electrical if the error stays.
-- ⚠️ No electrical fault confirmed yet.
+- Gimbal flex cable or connector damaged or loose (crash or disassembly).
+- Motor or position-feedback fault.
+- ⚠️ Not confirmed. Check mechanical first.
 
 | ![DJI Mini 4 Pro gimbal motor with flex connections](images/gimbal-13.jpg) | ![DJI Mini 4 Pro gimbal mounting area](images/gimbal-14.jpg) |
 |:---:|:---:|
-| *Candidate gimbal motor with flex connections* | *Gimbal mounting area inspected* |
+| *Gimbal motor and flex* | *Mounting area* |
 
-## 06 · Replacement parts
+## 05 · Parts
 
 | Part | Notes |
 |---|---|
-| Vibration dampers | Mini 4 Pro pair: left 3-hole, right 4-hole. Short version. Long tabs are fitting aids, trimmed after. |
-| Body side cover | Left cover is a guess. Confirm against aircraft orientation and the original part. |
-| Gimbal flex cable | Must be Mini 4 Pro. The Phantom 4/4A cable found earlier is wrong. Match connector layout and part number. |
-| Gimbal motor | Replace only after the faulty axis and compatibility are confirmed. |
+| Vibration dampers | Mini 4 Pro pair: left 3-hole, right 4-hole. Trim long tabs after fitting. |
+| Side cover | Confirm left/right against the original. |
+| Gimbal flex cable | Mini 4 Pro only (not Phantom 4). Match connector and part number. |
+| Gimbal motor | Only after the faulty axis is found. |
+
+- ⚠️ DJI recommends genuine or DJI-authorized parts (p.23).
 
 | ![DJI Mini 4 Pro gimbal vibration damper pair](images/gimbal-15.jpg) | ![DJI Mini 4 Pro body side covers](images/gimbal-16.jpg) |
 |:---:|:---:|
-| *Vibration damper pair (short)* | *Body side covers* |
+| *Dampers* | *Side covers* |
 
-## 07 · Next steps
+## 06 · Next steps
 
-1. Power off. Remove battery and propellers. Photograph cable routing and connector orientation.
-2. Inspect both dampers, side covers and gimbal arms: tears, distortion, rubbing, loose screws. Check the repaired arm and propellers for leftover crash damage.
-3. Replace damaged dampers and cover first. Gimbal must move freely. Don't force any axis.
-4. Inspect flex cables and connectors: tears, creases, loose seating, damaged contacts. Reseat only with power off. Replace a cable only after matching the exact part.
-5. Reassemble. Stationary startup test on a level surface:
-   - DJI Fly error details
-   - Gimbal self-test
-   - Pitch dial response
-   - Auto calibration again, then manual, once movement is free
-   - Record results for pitch, roll and yaw
-6. Still faulty → isolate the axis, check motor and feedback, or use a specialist repair. Full camera replacement is a last resort; may need calibration or pairing.
-7. ⚠️ Don't fly until the gimbal error is fixed and structure, propulsion and sensors are checked. Any later test flight: permitted open area, away from people, vehicles and buildings.
+1. Battery and propellers out. Photo the cable routing.
+2. Replace dampers and side cover. Gimbal must move freely. Don't force it.
+3. Inspect flex cable and connectors. Reseat with power off only.
+4. Power on flat, protector off, arms unfolded (p.11). Don't touch the gimbal once on (p.72).
+5. Recenter, then calibrate (Auto, then Manual).
+6. Calibrate IMU and compass (p.99). DJI's fix for gimbal drift (p.119).
+7. Still faulty → find the axis, check motor and feedback, or contact DJI Support (p.118).
+8. ⚠️ No flying until fixed and the full drone is checked (p.118).
 
-## 08 · Validation checklist
+## 07 · Done when
 
 - [ ] No gimbal error at startup
-- [ ] Smooth self-test, calibration succeeds
-- [ ] Pitch dial responds consistently, no uncontrolled motion
-- [ ] Stable live video and recording, no abnormal vibration
-- [ ] Mechanical and flight safety checks done
-
-### Status
-
-- ✅ Hinge replaced
-- ✅ Compass calibration
-- ✅ Brief hover
-- ❌ Gimbal calibration fails, gimbal error
-- ❓ Root cause not confirmed
+- [ ] Recenter and calibration succeed
+- [ ] Pitch dial works, no drift
+- [ ] Stable video, no vibration
+- [ ] Structure and safety checks done
 
 ### Reference
 
-- My photos, calibration screens and hover test.
+- My photos, DJI Fly screens and hover test.
+- DJI Mini 4 Pro User Manual v1.4, from [DJI downloads](https://www.dji.com/downloads/products/mini-4-pro). Page numbers refer to this version.
 
 ---
 
